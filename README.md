@@ -2,179 +2,184 @@
 
 # William Abreu
 
-### Quality Engineer • AI Enthusiast • Automation Engineer • Digital Solutions Builder
+### NOC Engineering • IT Operations • Incident Management • ITSM
 
-Building reliable software, intelligent automation and modern digital solutions.
+Supporting service availability, investigating incidents and continuously learning to build more reliable operations.
 
 <p>
   <a href="https://github.com/dutralabsio">
-    <img src="https://img.shields.io/badge/GitHub-DutraLabs-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-DutraLabs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub DutraLabs" />
   </a>
   <a href="https://www.linkedin.com/in/awtechpro/">
-    <img src="https://img.shields.io/badge/LinkedIn-Billy_Dutra-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-William_Abreu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn William Abreu" />
   </a>
-  <img src="https://img.shields.io/badge/Brazil-009C3B?style=for-the-badge&logo=brazil&logoColor=white" />
+  <img src="https://img.shields.io/badge/Based_in-Brazil-009C3B?style=for-the-badge" alt="Based in Brazil" />
 </p>
 
 ---
 
-*"Quality is engineered. Innovation is built."*
+*"Reliable operations start with clear signals, thoughtful investigation and good communication."*
 
 </div>
 
-# 👋 About Me
+## 👋 About Me
 
-I'm a **Quality Engineer** with **15+ years of experience** delivering software quality through engineering practices, automation and continuous improvement.
+I'm an **IT professional with 15+ years of experience** across **IT Operations, NOC, technical support and application support**.
 
-My passion is combining **Quality Engineering**, **Artificial Intelligence**, **Automation** and **Modern Web Technologies** to create scalable digital solutions that generate real business value.
+My experience includes **incident management, troubleshooting, root cause analysis (RCA), technical documentation and continuous improvement**. I enjoy understanding how services behave, investigating failures and collaborating with technical teams to support service stability.
 
-Today my focus goes beyond testing.
+With **5+ years of remote work experience**, I've developed autonomy, organization and clear communication while working with customers, stakeholders and cross-functional teams.
 
-I enjoy designing workflows, building intelligent automations, exploring AI-powered development and continuously learning new technologies that improve software delivery.
+My current career focus is **NOC Engineering**, combining my operational background with continued learning in **monitoring, observability, cloud infrastructure and SRE practices**.
 
----
-
-# 🚀 Current Focus
-
-- 🤖 Generative AI
-- 🧠 AI Agents
-- 🔗 Model Context Protocol (MCP)
-- 📚 Retrieval-Augmented Generation (RAG)
-- ✨ Prompt Engineering
-- ⚙️ Test Automation
-- 🌐 Modern Web Development
-- 🚀 Digital Products
-- 📈 Continuous Learning
+I'm analytical, collaborative and comfortable learning new tools. I value clear evidence, shared knowledge and a calm approach to problem-solving.
 
 ---
 
-# 💻 Tech Stack
+## 🎯 Professional Focus
 
-## Quality Engineering
+- 📡 NOC and IT Operations
+- 🚨 Incident investigation and troubleshooting
+- 🔎 Root cause analysis and continuous improvement
+- 🎫 IT Service Management (ITSM)
+- 📝 Technical documentation and knowledge sharing
+- 🤝 Collaboration between support, operations and development teams
+- 📊 Monitoring and observability — ongoing learning
+- ☁️ Cloud operations and reliability — ongoing learning
+
+---
+
+## 🛠️ Experience & Working Familiarity
+
+### Incident Management & Application Support
+
+My experience includes:
+
+- Investigating incidents and application issues
+- Analyzing symptoms and gathering technical evidence
+- Contributing to root cause analysis
+- Prioritizing technical demands and tracking progress
+- Documenting findings, procedures and troubleshooting steps
+- Collaborating with technical teams and stakeholders
+- Identifying opportunities to improve operational processes
+
+### ITSM & Work Management
+
+Tools I'm familiar with:
+
+- **ServiceNow** — tickets and ITSM processes
+- **Jira** — issue tracking and technical demands
+- **Azure DevOps** — work items and team collaboration
+- **Trello and ClickUp** — task organization and follow-up
+
+### Documentation & Communication
+
+- **Confluence and Notion** — technical documentation and knowledge organization
+- **Microsoft Teams and Slack** — operational communication and team collaboration
+- **Google Workspace** — shared documents and collaborative work
+
+### API Investigation
+
+My background also includes **API testing with Postman**, supporting the investigation of application behavior and integration issues.
+
+I bring this experience into operations by focusing on reproducible symptoms, clear evidence and communication with the teams responsible for each service.
+
+---
+
+## 📡 Monitoring & Observability
+
+I'm developing my knowledge of **Zabbix and Grafana**, with a focus on understanding how monitoring supports operational decisions.
+
+My learning priorities include:
+
+- Reading dashboards and interpreting alerts
+- Understanding metrics, logs and events
+- Recognizing availability and performance issues
+- Relating technical signals to affected services and users
+- Investigating duplicate alerts and false positives
+- Understanding when and how to escalate an incident
+
+I'm also exploring the capabilities of **Datadog, Dynatrace and New Relic** to broaden my understanding of observability platforms.
+
+---
+
+## 🚨 Critical Operations & Major Incidents
+
+I'm expanding my knowledge of **mission-critical environments, crisis management, war rooms and Major Incident Management**.
+
+Topics I'm developing include:
+
+- Incident severity, impact and urgency
+- Technical escalation and operational ownership
+- Clear communication during service disruption
+- Incident timelines and evidence collection
+- Recovery validation and service normalization
+- Shift handovers and continuity of investigation
+- Post-incident reviews and corrective actions
+
+My goal is to connect these practices with my existing experience in incident investigation, RCA and technical support.
+
+---
+
+## ☁️ Cloud, DevOps & SRE Learning
+
+I'm strengthening my foundations in:
+
+| Area | Learning Focus |
+|------|----------------|
+| Cloud | Azure, AWS and Google Cloud fundamentals |
+| Operating Systems | Linux and Windows troubleshooting |
+| Networking | TCP/IP, DNS, VPN, routing and connectivity |
+| SRE | Reliability, SLIs, SLOs and error budgets |
+| DevOps | Collaboration, version control and operational improvement |
+| Automation | Python, Shell Script and PowerShell fundamentals |
+
+I'm especially interested in how automation can reduce repetitive operational work and make troubleshooting more consistent.
+
+---
+
+## 🤖 AI for IT Operations
+
+I also explore how AI can support:
+
+- Organizing technical knowledge
+- Drafting and improving operational documentation
+- Summarizing incident timelines
+- Supporting learning and troubleshooting research
+
+I value reviewing AI-generated suggestions against technical evidence, documentation and operational procedures.
+
+---
+
+## 📚 Learning Through Practice
+
+This GitHub profile is a space to document my progress and develop practical studies around:
+
+- Monitoring and observability labs
+- Linux and networking exercises
+- API availability and connectivity checks
+- Incident simulations and troubleshooting notes
+- Runbooks and shift-handover templates
+- RCA and post-incident review examples
+- Introductory operational automation
+- Cloud and reliability fundamentals
+
+**I aim to document what I learn, explain my reasoning and make each exercise useful for real operational scenarios.**
+
+---
+
+## 🌎 Connect With Me
+
+I'm interested in opportunities in **NOC, IT Operations, ITSM, incident management, application support and technical support**, while continuing to develop toward reliability engineering.
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github" />
+  <a href="https://github.com/dutralabsio">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/awtechpro/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
-
-- Quality Assurance
-- Quality Engineering
-- Functional Testing
-- API Testing
-- Test Strategy
-- BDD
-- Agile Delivery
-
----
-
-## Automation
-
-<p>
-<img src="https://skillicons.dev/icons?i=ts" />
-</p>
-
-- Playwright
-- Selenium
-- Cucumber
-- TypeScript
-
----
-
-## Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" />
-</p>
-
----
-
-## Artificial Intelligence
-
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- AI Agents
-- MCP
-- RAG
-
----
-
-# ⭐ Main Skills
-
-| Quality | Automation | AI | Development |
-|----------|------------|----|-------------|
-| Quality Engineering | Playwright | Generative AI | HTML |
-| Quality Assurance | Selenium | AI Agents | CSS |
-| API Testing | Cucumber | Prompt Engineering | JavaScript |
-| Functional Testing | TypeScript | MCP | React |
-| BDD | Automation Strategy | RAG | Git & GitHub |
-
----
-
-# 🔥 Featured Areas
-
-### 🧪 Quality Engineering
-
-Building quality into the software development lifecycle through strategy, automation and continuous improvement.
-
-### 🤖 Artificial Intelligence
-
-Exploring AI to improve engineering workflows, productivity and digital experiences.
-
-### ⚙️ Automation
-
-Designing reliable automation solutions for web applications, APIs and development processes.
-
-### 🌐 Digital Solutions
-
-Creating modern websites, web applications and digital products with a strong engineering mindset.
-
----
-
-# 📚 Learning Journey
-
-Technology evolves every day.
-
-I'm continuously learning and experimenting with topics such as:
-
-- Agentic AI
-- AI Engineering
-- Prompt Engineering
-- Modern JavaScript
-- React Ecosystem
-- Software Architecture
-- Quality Engineering
-- Cloud Development
-- Developer Productivity
-- Automation Frameworks
-
----
-
-# 🌎 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/dutralabsio">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/dutrawilldbr/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 🧭 What You'll Find Here
-
-- Quality Engineering projects
-- Automation experiments
-- AI-powered solutions
-- Web development projects
-- Learning repositories
-- Technical studies
-- Digital product ideas
-- Open-source explorations
 
 ---
 
@@ -182,9 +187,9 @@ I'm continuously learning and experimenting with topics such as:
 
 ## Dutra Labs
 
-### Building Technology • Engineering Quality • Exploring AI
+### Understanding Systems • Supporting Operations • Developing Reliability
 
-*"Curiosity drives learning. Engineering builds trust. Quality delivers value."*
+*"Stay curious. Investigate carefully. Communicate clearly."*
 
 🤍 Thanks for visiting my profile!
 
