@@ -2,13 +2,13 @@
 
 # William Abreu
 
-### NOC Engineering • IT Operations • Incident Management • ITSM
+### Founder @ Dutra Labs IO • SaaS • Web Apps • APIs • IT Operations • Software Quality
 
-Supporting service availability, investigating incidents and continuously learning to build more reliable operations.
+Building digital products while bringing 15+ years of experience in technology operations, reliability, support and quality engineering.
 
 <p>
   <a href="https://github.com/dutralabsio">
-    <img src="https://img.shields.io/badge/GitHub-DutraLabs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub DutraLabs" />
+    <img src="https://img.shields.io/badge/GitHub-DutraLabs_IO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Dutra Labs IO" />
   </a>
   <a href="https://www.linkedin.com/in/awtechpro/">
     <img src="https://img.shields.io/badge/LinkedIn-William_Abreu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn William Abreu" />
@@ -18,166 +18,363 @@ Supporting service availability, investigating incidents and continuously learni
 
 ---
 
-*"Reliable operations start with clear signals, thoughtful investigation and good communication."*
+*"Build useful products. Understand the system. Improve continuously."*
 
 </div>
 
 ## 👋 About Me
 
-I'm an **IT professional with 15+ years of experience** across **IT Operations, NOC, technical support and application support**.
+I'm an **IT professional with 15+ years of experience** across **NOC, IT Operations, technical support, infrastructure, application support and software quality**.
 
-My experience includes **incident management, troubleshooting, root cause analysis (RCA), technical documentation and continuous improvement**. I enjoy understanding how services behave, investigating failures and collaborating with technical teams to support service stability.
+Throughout my career, I have worked in corporate and mission-critical environments supporting **service availability, incident management, troubleshooting, monitoring, operational stability, technical investigation and continuous improvement**.
 
-With **5+ years of remote work experience**, I've developed autonomy, organization and clear communication while working with customers, stakeholders and cross-functional teams.
+Today, I am expanding this background into **Web Development, SaaS and digital product engineering**, working hands-on with **web applications, APIs, authentication, databases, testing, debugging, version control and technical documentation**.
 
-My current career focus is **NOC Engineering**, combining my operational background with continued learning in **monitoring, observability, cloud infrastructure and SRE practices**.
+I'm also the **Founder of Dutra Labs IO**, where I participate directly in the design, architecture, development and continuous evolution of digital products and SaaS solutions.
 
-I'm analytical, collaborative and comfortable learning new tools. I value clear evidence, shared knowledge and a calm approach to problem-solving.
+My approach combines **operations, software quality, product thinking and hands-on development**.
+
+I use **AI-assisted development** as part of my daily workflow to support coding, analysis, troubleshooting, testing and documentation, always maintaining technical review, security awareness and quality standards.
+
+---
+
+## 🚀 What I'm Building
+
+### Dutra Labs IO
+
+**Dutra Labs IO** is a Brazilian technology startup focused on building useful digital products and custom software solutions for real business needs.
+
+My work as Founder includes:
+
+- Product discovery and requirements analysis
+- Product and technical architecture
+- Web application development
+- SaaS development
+- API design and integrations
+- Authentication and authorization
+- Database modeling and integration
+- Software testing and quality assurance
+- Debugging and troubleshooting
+- Technical documentation
+- Git-based development workflows
+- Security and reliability considerations
+- Continuous product improvement
+
+### Current Products
+
+#### Faz Oferta
+
+A digital product currently under development focused on helping businesses create and manage promotional offers more efficiently.
+
+My hands-on work includes areas such as:
+
+- SaaS architecture
+- Authentication and user management
+- Database and backend integration
+- APIs
+- Subscription architecture
+- Payment integration
+- Access control
+- Testing
+- Security
+- Product workflows
+- Technical documentation
+
+#### VagasToDay
+
+A digital platform currently under development focused on connecting companies, opportunities and professionals.
+
+The project is also part of my practical development journey involving product design, software architecture, APIs, databases and application workflows.
 
 ---
 
 ## 🎯 Professional Focus
 
-- 📡 NOC and IT Operations
-- 🚨 Incident investigation and troubleshooting
-- 🔎 Root cause analysis and continuous improvement
-- 🎫 IT Service Management (ITSM)
-- 📝 Technical documentation and knowledge sharing
-- 🤝 Collaboration between support, operations and development teams
-- 📊 Monitoring and observability — ongoing learning
-- ☁️ Cloud operations and reliability — ongoing learning
+My professional background and current technical focus connect several areas:
+
+- 💻 Web Application Development
+- 🚀 SaaS & Digital Products
+- 🔌 APIs & Integrations
+- 🗄️ Databases & Backend Services
+- 🔐 Authentication & Access Control
+- 🧪 Software Quality & Testing
+- 📡 NOC & IT Operations
+- 🚨 Incident Management
+- 🔎 Troubleshooting & Root Cause Analysis
+- 📊 Monitoring & Observability
+- ⚙️ Process Improvement
+- 🤖 AI-Assisted Development
 
 ---
 
-## 🛠️ Experience & Working Familiarity
+## 💻 Development & Product Engineering
 
-### Incident Management & Application Support
+I'm actively working with modern software development concepts and tools while building real projects.
+
+### Web Development
+
+- React
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+### Backend & Data
+
+- Supabase
+- PostgreSQL
+- REST APIs
+- Authentication
+- Authorization
+- Row Level Security
+- Database modeling
+
+### Development Workflow
+
+- Git
+- GitHub
+- GitLab
+- VS Code
+- Branch-based development
+- Code review practices
+- Technical documentation
+- Testing and validation
+- Debugging
+
+### Deployment & Infrastructure
+
+- Vercel
+- Supabase
+- GitHub-based workflows
+- Environment variables
+- Cloud application fundamentals
+- CI/CD concepts
+
+---
+
+## 🧪 Software Quality & Testing
+
+Software quality is an important part of my technical background.
 
 My experience includes:
 
-- Investigating incidents and application issues
-- Analyzing symptoms and gathering technical evidence
-- Contributing to root cause analysis
-- Prioritizing technical demands and tracking progress
-- Documenting findings, procedures and troubleshooting steps
-- Collaborating with technical teams and stakeholders
-- Identifying opportunities to improve operational processes
+- Functional testing
+- Regression testing
+- Exploratory testing
+- API testing
+- Integration validation
+- Defect investigation
+- Incident analysis
+- Requirements validation
+- Root cause analysis
+- Troubleshooting
+- Continuous improvement
 
-### ITSM & Work Management
+I also use testing as part of my development workflow to reduce regressions and improve confidence in software changes.
 
-Tools I'm familiar with:
+---
 
-- **ServiceNow** — tickets and ITSM processes
-- **Jira** — issue tracking and technical demands
+## 🔌 APIs & Integrations
+
+I have experience working with APIs both from an operational and development perspective.
+
+My activities include:
+
+- API testing with Postman
+- Request and response analysis
+- Authentication troubleshooting
+- Integration validation
+- HTTP status analysis
+- Error investigation
+- Backend integration
+- Webhook concepts
+- Reproducible technical investigation
+
+This combination of development and operations experience helps me investigate systems from both the **application** and **service reliability** perspectives.
+
+---
+
+## 📡 IT Operations & NOC
+
+My background includes extensive experience supporting corporate technology environments.
+
+Areas of experience include:
+
+- NOC operations
+- Infrastructure monitoring
+- Application monitoring
+- Incident management
+- Major incident support
+- Service restoration
+- Escalation management
+- Production support
+- Technical troubleshooting
+- Service availability
+- SLA-oriented operations
+- Business continuity
+- Cross-functional collaboration
+
+I have worked with technical teams, business stakeholders, vendors and support teams in environments where service stability and clear communication are critical.
+
+---
+
+## 🚨 Incident Management & Critical Operations
+
+My operational experience includes:
+
+- Critical incident handling
+- War room coordination
+- Incident investigation
+- Impact assessment
+- Technical escalation
+- Evidence collection
+- Troubleshooting
+- Service recovery
+- Root cause analysis
+- Incident communication
+- Post-incident improvement
+- Operational documentation
+
+I value structured investigation, clear communication and evidence-based decision-making during technical incidents.
+
+---
+
+## 📊 Monitoring & Observability
+
+I continue strengthening my knowledge in monitoring and observability.
+
+Technologies and concepts include:
+
+- Zabbix
+- Grafana
+- Metrics
+- Logs
+- Events
+- Alerts
+- Availability monitoring
+- Performance monitoring
+- Service health
+- Alert investigation
+- Operational dashboards
+
+I'm also studying broader observability concepts and platforms to better understand application and infrastructure behavior.
+
+---
+
+## ☁️ Infrastructure, Cloud & Reliability
+
+My technical background also includes infrastructure and networking concepts such as:
+
+| Area | Experience / Focus |
+|------|--------------------|
+| Operating Systems | Windows and Linux |
+| Networking | TCP/IP, DNS, DHCP, routing, VPN and connectivity |
+| Infrastructure | Servers, networking and corporate environments |
+| Monitoring | Availability, performance and operational indicators |
+| Cloud | Cloud infrastructure fundamentals |
+| Reliability | Availability, resilience and operational stability |
+| DevOps | Collaboration, automation and delivery practices |
+| SRE | Reliability concepts, SLIs, SLOs and operational improvement |
+
+---
+
+## 🛠️ ITSM & Operational Tools
+
+Tools and platforms I have worked with or have professional familiarity with include:
+
+- **ServiceNow** — ITSM and ticket management
+- **Jira** — issue tracking and technical work management
 - **Azure DevOps** — work items and team collaboration
-- **Trello and ClickUp** — task organization and follow-up
-
-### Documentation & Communication
-
-- **Confluence and Notion** — technical documentation and knowledge organization
-- **Microsoft Teams and Slack** — operational communication and team collaboration
-- **Google Workspace** — shared documents and collaborative work
-
-### API Investigation
-
-My background also includes **API testing with Postman**, supporting the investigation of application behavior and integration issues.
-
-I bring this experience into operations by focusing on reproducible symptoms, clear evidence and communication with the teams responsible for each service.
+- **Confluence** — technical documentation
+- **Notion** — documentation and knowledge organization
+- **Trello** — task organization
+- **ClickUp** — project and task management
+- **Microsoft Teams** — corporate collaboration
+- **Slack** — team communication
+- **Google Workspace** — collaborative work
 
 ---
 
-## 📡 Monitoring & Observability
+## 🤖 AI-Assisted Development
 
-I'm developing my knowledge of **Zabbix and Grafana**, with a focus on understanding how monitoring supports operational decisions.
+AI is part of my daily technical workflow.
 
-My learning priorities include:
+I use AI to support:
 
-- Reading dashboards and interpreting alerts
-- Understanding metrics, logs and events
-- Recognizing availability and performance issues
-- Relating technical signals to affected services and users
-- Investigating duplicate alerts and false positives
-- Understanding when and how to escalate an incident
+- Code analysis
+- Development assistance
+- Debugging
+- Troubleshooting
+- Test design
+- Documentation
+- Technical research
+- Requirements analysis
+- Refactoring support
+- Learning new technologies
+- Productivity improvement
 
-I'm also exploring the capabilities of **Datadog, Dynatrace and New Relic** to broaden my understanding of observability platforms.
+I treat AI as an **engineering support tool**, not as a replacement for technical validation.
 
----
-
-## 🚨 Critical Operations & Major Incidents
-
-I'm expanding my knowledge of **mission-critical environments, crisis management, war rooms and Major Incident Management**.
-
-Topics I'm developing include:
-
-- Incident severity, impact and urgency
-- Technical escalation and operational ownership
-- Clear communication during service disruption
-- Incident timelines and evidence collection
-- Recovery validation and service normalization
-- Shift handovers and continuity of investigation
-- Post-incident reviews and corrective actions
-
-My goal is to connect these practices with my existing experience in incident investigation, RCA and technical support.
+Generated suggestions are reviewed against code behavior, documentation, tests, security requirements and technical evidence.
 
 ---
 
-## ☁️ Cloud, DevOps & SRE Learning
+## 📚 Learning Through Real Projects
 
-I'm strengthening my foundations in:
+I prefer learning by building.
 
-| Area | Learning Focus |
-|------|----------------|
-| Cloud | Azure, AWS and Google Cloud fundamentals |
-| Operating Systems | Linux and Windows troubleshooting |
-| Networking | TCP/IP, DNS, VPN, routing and connectivity |
-| SRE | Reliability, SLIs, SLOs and error budgets |
-| DevOps | Collaboration, version control and operational improvement |
-| Automation | Python, Shell Script and PowerShell fundamentals |
+This GitHub profile documents practical work involving:
 
-I'm especially interested in how automation can reduce repetitive operational work and make troubleshooting more consistent.
+- SaaS development
+- Web applications
+- APIs
+- Databases
+- Authentication
+- Security
+- Software testing
+- Monitoring
+- Observability
+- Incident simulations
+- Troubleshooting
+- Automation
+- Technical documentation
+- Infrastructure
+- Reliability engineering
 
----
-
-## 🤖 AI for IT Operations
-
-I also explore how AI can support:
-
-- Organizing technical knowledge
-- Drafting and improving operational documentation
-- Summarizing incident timelines
-- Supporting learning and troubleshooting research
-
-I value reviewing AI-generated suggestions against technical evidence, documentation and operational procedures.
+My goal is not only to study technologies, but to understand **how they work together inside real systems and products**.
 
 ---
 
-## 📚 Learning Through Practice
+## 🧠 Engineering Mindset
 
-This GitHub profile is a space to document my progress and develop practical studies around:
+A few principles guide the way I work:
 
-- Monitoring and observability labs
-- Linux and networking exercises
-- API availability and connectivity checks
-- Incident simulations and troubleshooting notes
-- Runbooks and shift-handover templates
-- RCA and post-incident review examples
-- Introductory operational automation
-- Cloud and reliability fundamentals
-
-**I aim to document what I learn, explain my reasoning and make each exercise useful for real operational scenarios.**
+- Understand the problem before choosing the technology
+- Build useful solutions before adding unnecessary complexity
+- Investigate using evidence
+- Test what matters
+- Document important decisions
+- Treat security as part of development
+- Automate repetitive work when it makes sense
+- Communicate clearly during incidents
+- Learn continuously
+- Improve systems incrementally
 
 ---
 
 ## 🌎 Connect With Me
 
-I'm interested in opportunities in **NOC, IT Operations, ITSM, incident management, application support and technical support**, while continuing to develop toward reliability engineering.
+I'm interested in connecting with professionals, companies and teams working with:
+
+**Software Development • SaaS • Web Applications • APIs • Product Engineering • Software Quality • IT Operations • NOC • Reliability • Incident Management**
 
 <p>
   <a href="https://github.com/dutralabsio">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-DutraLabs_IO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Dutra Labs IO" />
   </a>
   <a href="https://www.linkedin.com/in/awtechpro/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-William_Abreu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn William Abreu" />
   </a>
 </p>
 
@@ -185,11 +382,13 @@ I'm interested in opportunities in **NOC, IT Operations, ITSM, incident manageme
 
 <div align="center">
 
-## Dutra Labs
+## Dutra Labs IO
 
-### Understanding Systems • Supporting Operations • Developing Reliability
+### Building Digital Products for Real Businesses
 
-*"Stay curious. Investigate carefully. Communicate clearly."*
+**SaaS • Web Apps • APIs • Software Quality • Technology Operations**
+
+*"Build useful. Keep it human. Evolve continuously."*
 
 🤍 Thanks for visiting my profile!
 
